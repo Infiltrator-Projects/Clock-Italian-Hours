@@ -1,6 +1,6 @@
 # Historical Italian Hours Clock · model
 
-[Complete reference](reference/README.md) · [Rebuild and test](reference/REBUILD.md) · [Coverage register](reference/COVERAGE.md)
+[Reference manual, reconstruction and verification (PDF)](GUIDE.pdf)
 
 Italian hours, or ore italiche, relate a time of day to sunset. Historical conventions include numbering towards 24 and choices of the bell that marks the new day. This resource times completed equal units from the calculated sunset itself, making the reset read zero.
 
