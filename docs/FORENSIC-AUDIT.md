@@ -1,3 +1,5 @@
+> Historical record from an earlier revision. Its test paths, dependencies and results belong to that revision. See the [current reference and test scope](reference/COVERAGE.md).
+
 # Review of 1.0.13
 
 The timer checks expiry of the oldest eligible sunset at UTC midnight. It wakes in one millisecond when the last usable sunset is about to expire.

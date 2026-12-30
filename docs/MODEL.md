@@ -1,19 +1,7 @@
-# Reading the Historical Italian Hours Clock
+# Historical Italian Hours Clock · model
 
-The display begins at 00:00 IT at sunset and counts ordinary hours and minutes, with optional seconds. At the next computed sunset it resets to zero. The interval between sunsets varies, so the hour count is not clamped to 23.
+[Complete reference](reference/README.md) · [Rebuild and test](reference/REBUILD.md) · [Coverage register](reference/COVERAGE.md)
 
-If sunset was at 18:30, 21:00 is 02:30 IT. At 06:30 the following morning the reading is 12:00 IT, provided no later sunset has occurred.
+Italian hours, or ore italiche, relate a time of day to sunset. Historical conventions include numbering towards 24 and choices of the bell that marks the new day. This resource times completed equal units from the calculated sunset itself, making the reset read zero.
 
-## Calculation
-
-Use the annual equation of time, solar declination, coordinates and a 0.833-degree horizon correction to find sunset. The timer checks the next unit, a new sunset and the UTC midnight when the oldest eligible sunset leaves the search window.
-
-## Limits
-
-Requires valid latitude and longitude. Missing solar crossings produce N/A. Invalid input fails. The solar event is approximate, not an independently observed historical sunset. Civil timezone and daylight saving do not change it. The solar model assumes an idealised sea-level horizon and standard depression. Local terrain and weather are not modelled.
-
-## Background
-
-Sunset-origin Italian hours were historically used in parts of Europe. Some historical conventions and instruments expressed the boundary differently. This resource implements zero-based elapsed time.
-
-The model is implemented in [clock.hpp](../src/clock.hpp) and checked separately in [reference.hpp](../tests/reference.hpp).
+Use the fixed-event calculation for sunset. Apply the noon model to each UTC candidate date, select the latest usable event ≤U and subtract it from U. The base hour is fixed. Never rescale the elapsed time by the length of the actual day. Never take elapsed hours modulo 24. An inverse reading needs the particular event date and location as well as the printed units.
