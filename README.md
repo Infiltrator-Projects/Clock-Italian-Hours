@@ -2,9 +2,9 @@
 
 Italian hours, or ore italiche, relate a time of day to sunset. Historical conventions include numbering towards 24 and choices of the bell that marks the new day. This resource times completed equal units from the calculated sunset itself, making the reset read zero.
 
-The InfiltratorOS clock resource `italian-hours` implements the rules in the [Historical Italian Hours Clock manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
+The InfiltratorOS clock resource `italian-hours` implements the rules in the [Historical Italian Hours Clock manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure and tests.
 
-- [History, cultural use, regional variants and annotated sources](docs/HISTORY.md) · also in the [manual](docs/GUIDE.pdf#page=14) from page 14
+- [History, cultural use and regional variants](docs/HISTORY.md) · also in the [manual](docs/GUIDE.pdf#page=14) from page 14
 - [Source history](SOURCE.md)
 
 ## Build and verify
